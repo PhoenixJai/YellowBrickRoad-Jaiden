@@ -31,7 +31,7 @@ _Please note, __Projects__, is just a suggestion. Over the years, some have made
 Generally, though, you should keep all your source code together in a _folder/directory_. _
 
 ## Make Changes
-* edit the `my-name` file inside the _FirstRepo_ directory, by adding your name to the file.
+* edit the `Jaiden` file inside the _FirstRepo_ directory, by adding your name to the file.
 
 
 ## How to Submit
